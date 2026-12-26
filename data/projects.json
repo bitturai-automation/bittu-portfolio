@@ -1,0 +1,1698 @@
+[
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "duration": "2 days",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "id": "fitness-tracker-app-ui-ux-design",
+  "title": "Fitness Tracker App UI/UX Design",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-fitness-tracker-app-ui-ux-design-1.webp",
+   "/img/projects/ui-fitness-tracker-app-ui-ux-design-2.webp",
+   "/img/projects/ui-fitness-tracker-app-ui-ux-design-3.webp",
+   "/img/projects/ui-fitness-tracker-app-ui-ux-design-4.webp"
+  ],
+  "altText": "Fitness app screens: onboarding, workouts and daily activity dashboard",
+  "description": [
+   "A practice project for a fitness app with a bold orange identity, covering onboarding, workouts and a daily dashboard."
+  ],
+  "challenge": [
+   "Fitness apps often crowd workouts, stats and goals onto one screen, so people struggle to see how today is going and what to do next."
+  ],
+  "approach": [
+   "A bold onboarding screen that gives one clear way to start",
+   "A workouts screen with search, category filters and resume-last-workout",
+   "A dashboard showing calories, streak and activity tiles"
+  ],
+  "outcome": [
+   "Today’s progress and the next workout are visible at a glance."
+  ],
+  "screens": "3 screens"
+ },
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "duration": "2 days",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "screens": "17+ screens",
+  "id": "shopping-app-e-commerce-mobile-ui-ux-design",
+  "title": "Shopping App: E-commerce Mobile UI/UX",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-shopping-app-e-commerce-mobile-ui-ux-design-1.webp",
+   "/img/projects/ui-shopping-app-e-commerce-mobile-ui-ux-design-2.webp"
+  ],
+  "altText": "Bittura shopping app home screen and full set of app screens",
+  "description": [
+   "A practice project for a shopping app, from onboarding and sign-in through browsing, product details and payment."
+  ],
+  "challenge": [
+   "With a large catalogue, shoppers can lose their way between finding a product, comparing it and paying for it."
+  ],
+  "approach": [
+   "Search, sort and filter at the top of the home screen",
+   "Round category shortcuts and clearly grouped deals",
+   "Short product and checkout screens built from shared components"
+  ],
+  "outcome": [
+   "A connected flow of 17+ screens built from 60+ components."
+  ]
+ },
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "duration": "8 days",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "screens": "1 screen",
+  "id": "fashion-shopping-app-mobile-ui-ux-design",
+  "title": "Fashion Shopping App: Mobile UI/UX",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-fashion-shopping-app-mobile-ui-ux-design-1.webp",
+   "/img/projects/ui-fashion-shopping-app-mobile-ui-ux-design-2.webp"
+  ],
+  "altText": "Fashion shopping app home screen with live banner, categories and discounts",
+  "description": [
+   "A practice for the home screen of a fashion shopping app."
+  ],
+  "challenge": [
+   "Fashion shoppers browse visually, but long text menus make categories and offers slow to find."
+  ],
+  "approach": [
+   "A live showcase banner to open the page",
+   "Ten categories as picture circles in two rows",
+   "Discounted products in large cards, with the cart one tap away"
+  ],
+  "outcome": [
+   "A home screen where categories and offers can be scanned quickly."
+  ]
+ },
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "duration": "2 days",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "screens": "1 page",
+  "id": "netflix-ui-ux-redesign-concept",
+  "title": "Netflix UI/UX Redesign Concept",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-netflix-ui-ux-redesign-concept-1.webp",
+   "/img/projects/ui-netflix-ui-ux-redesign-concept-2.webp"
+  ],
+  "altText": "Unofficial Netflix home page redesign concept",
+  "description": [
+   "An unofficial redesign concept of a streaming home page. It is not affiliated with or commissioned by Netflix."
+  ],
+  "challenge": [
+   "With so many titles, viewers can spend a long time scrolling before they know what is new or popular."
+  ],
+  "approach": [
+   "One featured title as the starting point",
+   "Just Release, then a numbered popular-this-week row",
+   "Themed shelves, with FAQs and sign-up at the end"
+  ],
+  "outcome": [
+   "A clearer order of content that brings new and trending titles forward."
+  ]
+ },
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "duration": "10 days",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "screens": "10 pages",
+  "id": "e-commerce-website-ui-ux-design",
+  "title": "Bloom & Bliss: Plant Store Website UI/UX",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-e-commerce-website-ui-ux-design-1.webp",
+   "/img/projects/ui-e-commerce-website-ui-ux-design-2.webp"
+  ],
+  "altText": "Bloom & Bliss plant store website design",
+  "description": [
+   "A practice project for an online plant store."
+  ],
+  "challenge": [
+   "First-time plant buyers often do not know which plant suits which room, so a plain product grid is not much help."
+  ],
+  "approach": [
+   "Shop-by-room tiles before the catalogue",
+   "Filters for category, price, rating, pot size and availability",
+   "Offers, reasons to trust the store and testimonials below"
+  ],
+  "outcome": [
+   "Visitors can start from their space and narrow down to a product."
+  ]
+ },
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "id": "software-team-website-ui-ux",
+  "title": "Software Team Website: UI/UX",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-software-team-1.webp",
+   "/img/projects/ui-software-team-2.webp"
+  ],
+  "altText": "Website design for a software development team service",
+  "description": [
+   "A practice website design for a team that builds software for companies."
+  ],
+  "challenge": [
+   "A company that builds development teams has a lot to explain: services, process, technology and proof. Visitors can easily miss why they should get in touch."
+  ],
+  "approach": [
+   "Open with the promise and one call to action",
+   "Follow with services, client logos and testimonials",
+   "Explain the tech stack and process, then invite visitors to hire"
+  ],
+  "outcome": [
+   "A long page that stays easy to scan, with a clear next step at key points."
+  ]
+ },
+ {
+  "subcategory": "UI/UX Design — Practice project",
+  "duration": "1 week",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ],
+  "screens": "5 pages",
+  "id": "buildexa-construction-company-website-ui-ux-design",
+  "title": "Buildexo: Construction Company Website UI/UX",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-buildexa-construction-company-website-ui-ux-design-1.webp",
+   "/img/projects/ui-buildexa-construction-company-website-ui-ux-design-2.webp"
+  ],
+  "altText": "Buildexo construction company website design",
+  "description": [
+   "A personal practice project for a construction company website."
+  ],
+  "challenge": [
+   "People hiring a construction firm need to trust it first, and then find an easy way to ask for a quote."
+  ],
+  "approach": [
+   "Experience and contact details right under the hero",
+   "Company story, projects and reasons to choose the firm",
+   "An enquiry form followed by testimonials"
+  ],
+  "outcome": [
+   "Trust signals come early and the quote button stays prominent in the header."
+  ]
+ },
+ {
+  "id": "remote-hiring-webinar-landing-page",
+  "title": "Remote Hiring Webinar: Landing Page UI/UX",
+  "category": "uiux",
+  "images": [
+   "/img/projects/ui-remote-hiring-webinar-landing-page-1.webp",
+   "/img/projects/ui-remote-hiring-webinar-landing-page-2.webp"
+  ],
+  "altText": "Landing page for a webinar on the future of remote hiring",
+  "description": [
+   "A practice landing page for a free webinar on remote hiring."
+  ],
+  "challenge": [
+   "Someone deciding whether to join a webinar wants to know the topic, the speakers and the time within seconds, then register without hunting."
+  ],
+  "approach": [
+   "Title and speaker faces first",
+   "Date, time and speaker details next",
+   "A large Register Now block, then venue and contacts"
+  ],
+  "outcome": [
+   "The key facts sit near the top with a clear route to registration."
+  ],
+  "subcategory": "UI/UX Design — Practice project",
+  "screens": "1 page",
+  "role": "UI/UX Designer",
+  "tools": [
+   "Figma"
+  ]
+ },
+ {
+  "id": "jain-realties",
+  "title": "Jain Realties",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Story",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789243242/22_w1fj0u.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789243275/26_s1vdgm.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789243243/6_p2surp.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789243239/jain_poster_2_nphvza.png"
+  ],
+  "description": [
+   "Jain Realties is a Nagpur-based real estate brand focused on premium residential projects. My role was to create a strong and consistent visual identity across their digital and outdoor marketing, with a design direction focused on premium, classy and aspirational communication."
+  ],
+  "challenge": [
+   "The brand needed social media creatives that could communicate the premium lifestyle and value of its real estate projects while standing out in a highly competitive real estate market. The key challenge was to move beyond generic property advertisements and create visuals that felt premium, sophisticated and brand-led."
+  ],
+  "approach": [
+   "I developed a visual direction centered around premium & classy aesthetics, strong typography, high-quality property visuals, sophisticated colour combinations, clean visual hierarchy, aspirational lifestyle communication and consistent brand presentation. Every creative was designed to make the property feel more than just a building — a premium lifestyle investment.",
+   "What I designed spans social media posts (campaign creatives, promotional posts, property highlights and engagement-focused content), Instagram stories (interactive and visually engaging stories for property promotion, campaigns and brand communication) and billboards & outdoor creatives (large-format advertising with strong visual impact and quick readability).",
+   "Premium doesn't mean complicated — it means every visual element feels intentional. I focused on creating designs with enough visual breathing room while using typography, imagery and composition to communicate luxury and trust."
+  ],
+  "outcome": [
+   "Social media posts, Instagram stories and outdoor creatives designed with a consistent, premium visual direction for a real estate brand."
+  ],
+  "role": "Graphic Designer / Visual Designer",
+  "tools": [
+   "Photoshop",
+   "Illustrator",
+   "Figma",
+   "Canva"
+  ]
+ },
+ {
+  "id": "the-wild-cafe",
+  "title": "The Wild Cafe",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Story",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789241935/5_ktkfwf.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789241936/3_tlucao.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789241933/4_llf0lf.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789241933/2_pakpy8.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789241925/1_hc2j3b.png"
+  ],
+  "description": [
+   "The Wild Cafe is a cafe brand focused on creating a memorable and inviting experience for its customers. I worked on developing engaging visual creatives that helped the brand communicate its offers, ambience and overall personality across both digital and offline touchpoints."
+  ],
+  "challenge": [
+   "The brand needed visually appealing marketing creatives that could grab attention, communicate offers quickly and encourage customers to visit and engage with the cafe. The challenge was to create designs that felt fresh, attractive and consistent while working across different formats."
+  ],
+  "approach": [
+   "I created a visual direction that focused on eye-catching compositions, appetizing food & beverage presentation, strong typography, clear promotional messaging, consistent brand styling, social-media-friendly layouts and high-impact offline advertising.",
+   "What I designed spans social media stories (promotional and engagement-focused stories built to capture attention and drive visits), posters (campaign and promotional posters designed for high visual impact), banners (digital and promotional banners communicating offers and campaigns) and standee designs (offline promotional creatives to attract attention inside and around the cafe)."
+  ],
+  "outcome": [
+   "Social media stories, posters, banners and standees designed for a cafe brand, covering both digital and in-store formats."
+  ],
+  "role": "Graphic Designer / Visual Designer",
+  "tools": [
+   "Photoshop",
+   "Illustrator",
+   "Canva"
+  ]
+ },
+ {
+  "id": "atulya-jewellers",
+  "title": "Atulya Jewellers",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Story",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789242807/7_oh4tci.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789242809/6_lxoiqg.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789242807/5_hp02tl.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786109905/WhatsApp_Image_2026-08-07_at_6.42.01_PM_2_myvckr.jpg"
+  ],
+  "description": [
+   "Atulya Jewellers is a jewellery brand where the visual presentation plays an important role in communicating luxury, elegance and trust. I worked on the brand's social media design, creating premium and visually consistent content to strengthen its digital presence."
+  ],
+  "challenge": [
+   "Jewellery is a highly visual category, so the social media presence needed to feel premium, sophisticated and aspirational while keeping the jewellery itself at the center of attention. The goal was to create content that looked polished and consistent across the brand's social platforms."
+  ],
+  "approach": [
+   "I developed creatives around luxury-focused visual compositions, elegant typography, premium colour combinations, high-quality jewellery presentation, clean layouts and visual hierarchy, festive & occasion-based creatives and consistent social media aesthetics.",
+   "What I designed spans social media posts (premium product showcases, promotional creatives and brand communication), social media stories (engaging story designs for products, occasions, campaigns and festive communication) and campaign creatives (visually strong creatives built around important jewellery campaigns and occasions)."
+  ],
+  "outcome": [
+   "Social media posts, stories and campaign creatives designed with a consistent, premium look for a jewellery brand."
+  ],
+  "role": "Graphic Designer / Social Media Designer",
+  "tools": [
+   "Photoshop",
+   "Illustrator",
+   "Canva",
+   "Figma"
+  ]
+ },
+ {
+  "id": "sdpl",
+  "title": "SDPL",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Story",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789244055/15_dqca0n.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789244052/16_dy1yub.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789244042/17_a4rc23.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789244041/18_cjwiaz.png"
+  ],
+  "description": [
+   "SDPL is a real estate brand for which I worked across multiple marketing touchpoints, creating a consistent and premium visual presence across digital, social media and outdoor advertising. The objective was to present the brand and its properties in a visually engaging way while maintaining consistency across different formats."
+  ],
+  "challenge": [
+   "Real estate marketing requires creatives that can communicate property value, lifestyle and key information quickly while still looking premium and attention-grabbing. The challenge was to adapt the brand communication across multiple platforms and formats without losing visual consistency."
+  ],
+  "approach": [
+   "I developed a visual communication system focused on premium property presentation, strong typography & hierarchy, high-impact compositions, consistent brand styling, lifestyle-focused visuals, promotional storytelling and AI-assisted visual content.",
+   "What I designed spans social media designs (property promotions, campaigns, informative posts and engagement-focused creatives), AI videos (AI-assisted promotional videos and visual storytelling showcasing properties in a more engaging format), banners & posters (high-impact promotional creatives for campaigns and property communication), standee designs (print-ready promotional designs for on-ground marketing and property events) and hoarding designs (large-format outdoor creatives for maximum visibility and quick communication)."
+  ],
+  "outcome": [
+   "A consistent visual language applied across social media, AI video, print and outdoor advertising for a real estate brand."
+  ],
+  "role": "Graphic Designer / Visual Designer",
+  "tools": [
+   "Photoshop",
+   "Illustrator",
+   "Canva",
+   "Figma",
+   "AI Design Tools"
+  ]
+ },
+ {
+  "id": "bon-patisserie",
+  "title": "Bon Patisserie",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Story",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786109910/WhatsApp_Image_2026-08-07_at_6.42.02_PM_e1duur.jpg",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786109907/WhatsApp_Image_2026-08-07_at_6.42.02_PM_1_ud5ltm.jpg",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789242726/bon_story_2_im4ybh.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789242726/bon_story_1_wt82pg.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1789242725/2_stories_vaewr7.png"
+  ],
+  "description": [
+   "Bon Patisserie is a cafe brand that wanted its digital presence to feel funky, playful and creative rather than following a conventional cafe design style. I worked on creating visually expressive social media content that captured the brand's personality and made each creative instantly eye-catching."
+  ],
+  "challenge": [
+   "The key challenge was to make the brand stand out in a crowded food & cafe space while keeping the communication fun, energetic and visually memorable."
+  ],
+  "approach": [
+   "I explored a bold visual direction using funky compositions, playful typography, vibrant visual elements, creative food presentation, unexpected layouts, strong colour combinations and social-first compositions. The goal was to make every post feel like a piece of creative content, not just a promotional advertisement.",
+   "What I designed spans social media graphics (creative posts built around products, promotions and brand communication) and posters (bold promotional posters with expressive layouts and strong visual hierarchy). Design objective: make the brand feel as exciting visually as the experience it offers."
+  ],
+  "outcome": [
+   "Bringing a funky, playful visual personality to Bon Patisserie through bold social media and campaign design — helping the brand feel as exciting visually as the experience it offers."
+  ],
+  "role": "Graphic Designer / Visual Designer",
+  "tools": [
+   "Photoshop",
+   "Illustrator",
+   "Canva"
+  ]
+ },
+ {
+  "id": "airtel-app-download-post",
+  "title": "Airtel: App Download Post",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/airtel-app-download-post.webp"
+  ],
+  "altText": "Airtel — App Download Post — social media post design by Bittu Rai",
+  "description": [
+   "A social media post promoting the Airtel app for mobile recharge, bill payments, broadband and digital services."
+  ],
+  "challenge": [
+   "Say what the app does and get people to download it, in one glance."
+  ],
+  "approach": [
+   "I put the phone and the Airtel logo large on a bold red background, with a three-line headline and a clear download button, plus a service strip at the bottom."
+  ],
+  "outcome": [
+   "A clean, high-contrast app promotion post in the brand's red and white."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "premium-row-houses-post",
+  "title": "Premium Row Houses",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/premium-row-houses-post.webp"
+  ],
+  "altText": "Premium Row Houses — social media post design by Bittu Rai",
+  "description": [
+   "A social media post for premium row houses, with the home shown as the main visual and the key details kept short."
+  ],
+  "challenge": [
+   "Make a real estate post feel premium and easy to read, with the property doing most of the talking."
+  ],
+  "approach": [
+   "I used a full-bleed photo of the house with a blue sky, kept the headline at the top left, and listed the home types and features in small highlighted chips, with contact details at the bottom."
+  ],
+  "outcome": [
+   "A premium-looking property post where the home is clear and the contact details are easy to find."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "french-essence-oud-rush",
+  "title": "French Essence: Oud Rush",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/french-essence-oud-rush.webp"
+  ],
+  "altText": "French Essence — Oud Rush — social media post design by Bittu Rai",
+  "description": [
+   "A social media post for a luxury fragrance, Oud Rush by French Essence, built around the bottle."
+  ],
+  "challenge": [
+   "Show a perfume in a way that feels rich and desirable, using only an image and a few words."
+  ],
+  "approach": [
+   "I placed the bottle at the centre on a warm gold-and-black background with a golden drip of oil, and kept the text to a headline and one short line."
+  ],
+  "outcome": [
+   "A dark, premium fragrance post with the product as the one clear focus."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "dedicated-pro-business-post",
+  "title": "Dedicated PRO: Simplify Your Business",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/dedicated-pro-business-post.webp"
+  ],
+  "altText": "Dedicated PRO — Simplify Your Business — social media post design by Bittu Rai",
+  "description": [
+   "A social media post for a dedicated PRO service, with the message “Get a Dedicated PRO — Simplify Your Business”."
+  ],
+  "challenge": [
+   "Explain a business service visually and keep the message simple."
+  ],
+  "approach": [
+   "I showed a relaxed professional with a laptop on a cloud above a city skyline, with a bold headline and the key phrase highlighted in a red box."
+  ],
+  "outcome": [
+   "A light, friendly post that makes a business service feel easy."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "property-ai-post",
+  "title": "Property AI",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/property-ai-post.webp"
+  ],
+  "altText": "Property AI — social media post design by Bittu Rai",
+  "description": [
+   "A social media post for Property AI, an AI-powered platform for discovering, evaluating and growing real estate opportunities."
+  ],
+  "challenge": [
+   "Present an AI product for real estate in a way that feels modern but still trustworthy."
+  ],
+  "approach": [
+   "I used a glass-fronted building at dusk with an orange glow on a dark background, and three short benefit tiles under the headline."
+  ],
+  "outcome": [
+   "A modern tech-meets-property post with a clear headline and three easy-to-scan benefits."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "airtel-data-plans-post",
+  "title": "Airtel: Data Plans",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/airtel-data-plans-post.webp"
+  ],
+  "altText": "Airtel — Data Plans — social media post design by Bittu Rai",
+  "description": [
+   "A social media post about Airtel data plans, with quick actions for buying data, buying airtime, checking balance and contacting support."
+  ],
+  "challenge": [
+   "Show several actions in one post without it looking crowded."
+  ],
+  "approach": [
+   "I placed a person on a red chair at the centre and arranged four rounded action buttons around her, with the headline in a red bubble above."
+  ],
+  "outcome": [
+   "A playful, organised post that shows what the app can do at a glance."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "agentic-ai-for-enterprises-post",
+  "title": "Agentic AI for Enterprises",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/agentic-ai-for-enterprises-post.webp"
+  ],
+  "altText": "Agentic AI for Enterprises — social media post design by Bittu Rai",
+  "description": [
+   "A social media post about agentic AI for enterprises, listing five benefits for modern businesses."
+  ],
+  "challenge": [
+   "Make a technical AI topic look clear and strong, not complicated."
+  ],
+  "approach": [
+   "I used a glowing AI figure on a dark background with orange light, a large headline, and five short points with simple icons."
+  ],
+  "outcome": [
+   "A bold, dark tech post that keeps a complex topic easy to scan."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "hire-faster-manage-smarter-post",
+  "title": "Hire Faster. Manage Smarter.",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/hire-faster-manage-smarter-post.webp"
+  ],
+  "altText": "Hire Faster. Manage Smarter. — social media post design by Bittu Rai",
+  "description": [
+   "A social media post for end-to-end HR solutions for growing businesses, under the headline “Hire Faster. Manage Smarter.”"
+  ],
+  "challenge": [
+   "Make an HR service feel modern and approachable."
+  ],
+  "approach": [
+   "I used a purple gradient with a relaxed professional at a desk, and a two-line headline with the second line in a lighter colour."
+  ],
+  "outcome": [
+   "A clean, colourful HR service post with a headline that is easy to remember."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "blinkit-10-minute-delivery-post",
+  "title": "Blinkit: Delivered in 10 Minutes",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "/img/projects/blinkit-10-minute-delivery-post.webp"
+  ],
+  "altText": "Blinkit — Delivered in 10 Minutes — social media post design by Bittu Rai",
+  "description": [
+   "A social media post for Blinkit, built around the message “Everything You Need Delivered in 10 Minutes”."
+  ],
+  "challenge": [
+   "Communicate speed and variety for a quick-delivery app in one post."
+  ],
+  "approach": [
+   "I used a bright yellow background with two app screens in front and a person sitting on a sofa, with the “10 Minutes” part highlighted in green."
+  ],
+  "outcome": [
+   "A bright, energetic quick-commerce post that puts the delivery promise first."
+  ],
+  "role": "Graphic Designer / Social Media Designer"
+ },
+ {
+  "id": "zest",
+  "title": "Zest",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1787769706/zest_fnjpvt.jpg"
+  ],
+  "description": [
+   "A social media post for Zest, my college fest, designed to stand out in students' crowded feeds."
+  ],
+  "challenge": [
+   "The post had to grab attention among hundreds of other event posts on students' feeds, and the key details still had to be readable at thumbnail size."
+  ],
+  "approach": [
+   "I kept the design bold and energetic, using bright colours and strong typography to match the excitement of the fest. Key event details were placed in a clear hierarchy so they stay readable even as a small thumbnail."
+  ],
+  "outcome": [
+   "A bold, easy-to-scan fest post, and one of my early lessons in designing for a crowded, fast-scrolling feed."
+  ],
+  "client": "Zest"
+ },
+ {
+  "id": "sponsorship-invitation-nakash-aziz-live",
+  "title": "Sponsorship Invitation: Nakash Aziz Live",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1787769699/Sponsorship_Invitation_-_Nakash_Aziz_Live_in_Concert_at_Lingayas_Vidyapeeth_We_are_thrille_zxnmc2.jpg"
+  ],
+  "description": [
+   "A sponsorship invitation for a live concert at my college fest, Zest, made to be sent to potential sponsors and brands."
+  ],
+  "challenge": [
+   "It had to look credible to a business audience while still carrying the fest's energetic branding."
+  ],
+  "approach": [
+   "I kept the layout structured and professional, and arranged the essentials — artist, date, venue and contact — so they can be scanned in seconds."
+  ],
+  "outcome": [
+   "An invitation designed to make sponsors take the opportunity seriously at first glance."
+  ]
+ },
+ {
+  "id": "flashaid-ads",
+  "title": "FlashAid Ads",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1787771287/FLASHAID_ADS_cwmipr.png"
+  ],
+  "description": [
+   "An ad creative for a client whose main requirement was performance — the design needed to convert, not just look good."
+  ],
+  "challenge": [
+   "The creative had to communicate its offer almost instantly and push people to act, rather than just look attractive."
+  ],
+  "approach": [
+   "I focused on a clear value proposition up top, a strong-contrast call-to-action and minimal distractions around it, based on what typically performs well in paid social. Colour and copy hierarchy were arranged so the offer is understood in under two seconds."
+  ],
+  "outcome": [
+   "A clean, conversion-focused ad that puts clarity ahead of pure aesthetics."
+  ]
+ },
+ {
+  "id": "jewellery",
+  "title": "Jewellery",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786109904/WhatsApp_Image_2026-08-07_at_6.42.01_PM_1_yhiysa.jpg"
+  ],
+  "description": [
+   "A social media post for a jewellery client who wanted a classy, premium look."
+  ],
+  "challenge": [
+   "The post had to feel premium, never cheap or cluttered, with the product as the clear focus."
+  ],
+  "approach": [
+   "I leaned into darker tones, subtle metallic accents and generous spacing — the visual language I use across most of my jewellery and luxury work. The product stays the visual focus, with type and graphics in a supporting role, and every choice from font weight to spacing was made with restraint."
+  ],
+  "outcome": [
+   "A premium-feeling post that shows how tone and restraint can make a design feel luxurious."
+  ]
+ },
+ {
+  "id": "selected-demo-post",
+  "title": "Selected Demo Post",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786109913/WhatsApp_Image_2026-08-07_at_6.42.00_PM_mxtwuf.jpg"
+  ],
+  "description": [
+   "A self-initiated demo post, created without a live client brief to show my design range."
+  ],
+  "challenge": [
+   "With no client brief, the goal was to show range and get selected for design opportunities by treating the post like a real project."
+  ],
+  "approach": [
+   "I picked a concept, researched references and refined the layout through multiple iterations before finalising it."
+  ],
+  "outcome": [
+   "A self-initiated demo post, created to practise and demonstrate a design process."
+  ]
+ },
+ {
+  "id": "natural-product",
+  "title": "Natural Product",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786105116/img-024-56f2e131a8_hyjyft.jpg"
+  ],
+  "description": [
+   "A post for a natural product brand that wanted a unique ad showing the product in enough detail to explain what it does."
+  ],
+  "challenge": [
+   "Show the product clearly enough that people understand what it does and why it's different, instead of just decorating it."
+  ],
+  "approach": [
+   "I researched how similar natural and organic product brands present ingredients and benefits visually, then built a layout that balances product photography with clear, scannable text."
+  ],
+  "outcome": [
+   "A post that informs as much as it attracts, with the product's story clear at a glance."
+  ]
+ },
+ {
+  "id": "stories-shaping-tomorrow",
+  "title": "Stories Shaping Tomorrow",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786127800/Stories_Shaping_Tomorrow_g6jcbx.png"
+  ],
+  "description": [
+   "A TEDx post made for a founder speaker, with one instruction: keep it simple, with her face as the main focus."
+  ],
+  "challenge": [
+   "Keep the design simple and make the speaker, not the graphics, the focal point."
+  ],
+  "approach": [
+   "I designed the layout around her portrait first, then added minimal supporting text and the TEDx branding without letting it compete with her. Typography stays understated so the focus never shifts away from the speaker."
+  ],
+  "outcome": [
+   "A clean speaker post designed around a person's presence rather than around graphics."
+  ]
+ },
+ {
+  "id": "design-post",
+  "title": "Design Post",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786130895/9_jlsfk0.png"
+  ],
+  "description": [
+   "A post for a jewellery brand that wanted its pieces shown in a premium, classy design."
+  ],
+  "challenge": [
+   "Reflect the craftsmanship of the product and give the jewellery centre stage."
+  ],
+  "approach": [
+   "I built the layout around close, detailed product shots on a dark, neutral background so the jewellery pops without extra noise. Typography and spacing were kept minimal and elegant, in line with the premium tone the client asked for."
+  ],
+  "outcome": [
+   "A post that positions the jewellery as the centrepiece, exactly as the brief required."
+  ]
+ },
+ {
+  "id": "real-estate",
+  "title": "Real Estate",
+  "category": "graphic",
+  "subcategory": "Social Media Design — Post",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1787769818/bite_5_x9fm0h.png"
+  ],
+  "description": [
+   "A post for a real estate brand that wanted a premium, unique design with a sense of nature."
+  ],
+  "challenge": [
+   "Move away from the usual plain floor-plan style post while keeping a premium tone."
+  ],
+  "approach": [
+   "I researched how upscale real estate brands blend architecture with natural elements like greenery, sky and light, then built a layout combining property visuals with organic textures. The typography stays clean and confident to match the premium tone."
+  ],
+  "outcome": [
+   "A real estate post that pushes beyond the category's usual visual clichés."
+  ]
+ },
+ {
+  "id": "aditya-ortho-insurance-and-orthopedic-storefront",
+  "title": "Aditya Ortho: Storefront Signage & Print Set",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-2.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-3.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-4.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-5.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-6.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-7.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-8.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-9.webp",
+   "/img/projects/aditya-ortho-insurance-and-orthopedic-storefront-10.webp"
+  ],
+  "altText": "Aditya Ortho storefront mockup with red and yellow signage, window graphics and standees, designed by Bittu Rai",
+  "description": [
+   "Aditya Ortho is a multi-service centre in Bokaro offering insurance services, orthopedic products, and print, xerox and lamination. This is the full signage and print set designed for its shop: main signboard, window graphic, vertical standees, strip signs and service cards. The first image is a storefront mockup showing how it comes together."
+  ],
+  "challenge": [
+   "One small shop had to explain three different things at a glance: insurance services, orthopedic products and print services, on signs of very different sizes and shapes."
+  ],
+  "approach": [
+   "I built one red and yellow visual system and reused it on every piece: the shop name in bold white and yellow, services in clear icon rows, and the 20% offer as a bright yellow highlight. Each file was laid out at its own print size, from a 12 × 1 ft strip to an 8 × 7 ft banner, so the hierarchy stays readable from the street."
+  ],
+  "outcome": [
+   "A print-ready set in nine sizes: an 11 × 3 ft main signboard, an 8 × 7 ft banner, a 12 × 1 ft strip, two 2 × 7 ft standees, two 11.8 inch × 12 ft vertical signs and two 3.75 × 2.3 inch cards (services and contact)."
+  ],
+  "role": "Graphic Designer"
+ },
+ {
+  "id": "zest-fest-invitation",
+  "title": "Zest Fest Invitation",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1787770657/ZEST_INVITATION_bmhfqd.jpg"
+  ],
+  "description": [
+   "My college fest invite, designed as a single collage banner that brings every Zest event into one shareable visual."
+  ],
+  "challenge": [
+   "It needed to work both as a print banner and as a shareable social invite."
+  ],
+  "approach": [
+   "I approached it the same way as my Zest poster, gathering visuals from each event and arranging them with clear hierarchy so the fest name stands out first, and kept text legible at multiple sizes."
+  ],
+  "outcome": [
+   "One asset that works across two different formats."
+  ],
+  "client": "Zest"
+ },
+ {
+  "id": "indus-aviva",
+  "title": "INDUS AVIVA",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786132363/17_hvzua1.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786132406/18_f3kgkd.png"
+  ],
+  "description": [
+   "Indus Aviva is an Indian water storage tank manufacturer that wanted a minimal, premium look for its company profile."
+  ],
+  "challenge": [
+   "Present an affordable but quality-focused manufacturer in a minimal, premium and professional way."
+  ],
+  "approach": [
+   "I started by understanding their positioning, then researched how similar B2B manufacturing brands present themselves professionally. I kept the layout clean and spacious, using generous white space and a simple grid so the document feels premium and easy to navigate. The final profile reflects the brand's mission of accessibility and quality without feeling cluttered."
+  ],
+  "outcome": [
+   "Welcome to Indus Aviva, where kindness and a desire to make a difference drive our mission. Our name reflects our Indian heritage and our commitment to ushering in a new era of hope and renewal for the common man. The name Aviva, meaning \"a new springtime,\" symbolizes our desire to bring about positive change in the lives of those we serve. The COVID-19 pandemic inspired us to contribute to our society, realizing that earning from business enables us to provide meaningful support. We established Indus Aviva in 2021, focusing on manufacturing superior, affordable, and accessible water storage tanks for all."
+  ],
+  "role": "Graphic Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "abgelica-enterprises",
+  "title": "Abgelica Enterprises",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786132409/15_ipmijq.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786132361/16_p9cxpw.png"
+  ],
+  "description": [
+   "Abgelica Enterprises is a Delhi-headquartered manpower supply company serving clients across India."
+  ],
+  "challenge": [
+   "The brief was for a very classy, simple design that's easy to understand at a glance."
+  ],
+  "approach": [
+   "I researched how established B2B service companies structure their profiles — services, experience and sectors served — and organised the content in that same logical, scannable order. Typography and colour were kept restrained so the document reads as professional and trustworthy rather than flashy. The result is a company profile a decision-maker can skim in minutes and still walk away with a clear picture of the business."
+  ],
+  "outcome": [
+   "We are one of the reputed manpower supply companies in India, headquartered in Delhi, focused on providing manpower supply services throughout India for the past 12 years. We are the one-stop solution for manpower supply in India, meeting the requirement of general and technical services for all major industrial sectors such as Facilities Management, Manpower & Security Service, and Horticulture & Exhibition Services. With over 12 years of service, we provide skilled and unskilled labour across different industrial sectors. Our goal is to provide quality manpower supply services to all our clients in India."
+  ],
+  "role": "Graphic Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-richard-and-partners-travel",
+  "title": "Richard and Partners: Travel Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-richard-and-partners-travel.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a travel and tour company, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a travel and tour company, shown with both sides of the fold.",
+   "The layout uses canal-city photography with navy and coral diagonal bands that run across the panels."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "A travel company has to sell the feeling of a trip while still fitting services, team and contact details into six narrow panels."
+  ],
+  "approach": [
+   "Large canal-city photos set the mood, and navy and coral diagonal bands lead the eye from panel to panel. Services, team and contact each get a clear place of their own."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept where photography and information share one consistent visual system."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-digital-marketing",
+  "title": "Digital Marketing Agency Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-digital-marketing.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a digital marketing agency, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a digital marketing agency, shown with both sides of the fold.",
+   "Red, black and white angled blocks separate the company intro, vision, mission, services and contact details."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "An agency brochure carries a lot of content (vision, mission, services and contacts), which can easily turn into a wall of text."
+  ],
+  "approach": [
+   "Angled red and black blocks split the content into short sections, with icons and bold headings to make each one easy to find."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept that a reader can scan section by section."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-art-exhibition",
+  "title": "Art Exhibition Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-art-exhibition.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a museum art exhibition on ancient Persia, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a museum art exhibition on ancient Persia, shown with both sides of the fold.",
+   "Colourful artwork and paint splashes frame the event dates, venue, purpose and collection highlights."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "The brochure needs to feel artistic and still give visitors practical facts such as dates, timings, venue and tickets."
+  ],
+  "approach": [
+   "Artwork and paint splashes carry the exhibition mood, while the practical details sit on calm panels with clear headings and bullet points."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept that works as both an exhibition teaser and a visitor guide."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-burger-menu",
+  "title": "Burger Restaurant Menu Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-burger-menu.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a burger restaurant, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a burger restaurant, shown with both sides of the fold.",
+   "Warm amber panels and large food photography sit alongside the menu, drinks list, offer and contact details."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "A long menu and drinks list has to stay readable next to food photography that makes people hungry."
+  ],
+  "approach": [
+   "Warm amber panels frame large burger photos, and items are set in simple lists with prices aligned on the right. The offer is highlighted with a round badge."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept that combines the menu, offer and contact details in one piece."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-creative-business-agency",
+  "title": "Creative Business Agency Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-creative-business-agency.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a creative business agency, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a creative business agency, shown with both sides of the fold.",
+   "A red and white system of sharp triangles organises the about, services, process, team and contact panels."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "The agency has to explain who it is, how it works, what it offers and who is on the team without feeling crowded."
+  ],
+  "approach": [
+   "A red and white triangle system ties the panels together, with generous white space, short headings, icons and team photos."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept with one topic per panel and a consistent brand look."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-business-agency-navy-gold",
+  "title": "Business Agency Brochure: Navy & Gold",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-business-agency-navy-gold.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a business agency, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a business agency, shown with both sides of the fold.",
+   "A deep navy and gold palette with halftone accents presents the company, services, pricing and benefits."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "A business service brochure needs to look premium and trustworthy while covering services, pricing and benefits."
+  ],
+  "approach": [
+   "A deep navy base with gold halftone accents creates the premium feel. Gold blocks group the services, and pricing and benefits get their own panels."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept with a confident cover and a clearly grouped inside."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-gym-fitness-green",
+  "title": "Gym & Fitness Brochure: Green",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-gym-fitness-green.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a gym and fitness centre, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a gym and fitness centre.",
+   "Green angled panels, black-and-white photography and tall condensed type lead to a membership offer. Shown as a folded mockup."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "A gym brochure has to feel energetic and push people towards joining, without hiding the facility details."
+  ],
+  "approach": [
+   "Bright green angled panels, black-and-white photography and tall condensed headlines create energy, with facilities listed under short subheadings."
+  ],
+  "outcome": [
+   "A folded tri-fold concept that leads with a healthy-life message and a membership offer."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-gym-fitness-red",
+  "title": "Gym & Fitness Brochure: Red & Black",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-gym-fitness-red.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a gym and fitness centre, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a gym and fitness centre, shown with both sides of the fold.",
+   "A high-contrast red and black layout with condensed headlines covers services, facilities, trainer and offer."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "Services, facilities, a trainer profile and an offer all need attention, so the layout needs a strong order."
+  ],
+  "approach": [
+   "A red and black contrast with condensed headlines and diagonal cuts separates each topic and keeps the call to action prominent."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept with a bold cover and a structured inside."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-japanese-restaurant-menu",
+  "title": "Japanese Restaurant Menu Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-japanese-restaurant-menu.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a Japanese restaurant, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a Japanese restaurant.",
+   "A dark background with red labels and food illustrations groups appetizers, sushi, noodle soup and specials. Shown as a folded mockup."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "The menu has several categories and two price sizes, and guests should find a dish quickly."
+  ],
+  "approach": [
+   "A dark background makes the food illustrations stand out, and red labels mark appetizers, sushi, noodle soup and the special menu."
+  ],
+  "outcome": [
+   "A folded menu concept with clearly grouped categories and a distinct restaurant character."
+  ]
+ },
+ {
+  "id": "tri-fold-brochure-school-admission",
+  "title": "School Admission Brochure",
+  "category": "graphic",
+  "subcategory": "Printing Material",
+  "images": [
+   "/img/projects/tri-fold-brochure-school-admission.webp"
+  ],
+  "altText": "Tri-fold brochure concept for a school admission campaign, designed by Bittu Rai",
+  "description": [
+   "A tri-fold brochure concept for a school admission campaign, shown with both sides of the fold.",
+   "Red, yellow and cream curves with circular photo frames present registration, facilities and reasons to choose the school."
+  ],
+  "role": "Graphic Designer",
+  "challenge": [
+   "Parents and students need to see that admissions are open and find reasons to choose the school at a glance."
+  ],
+  "approach": [
+   "Friendly red, yellow and cream curves with circular student photos keep it welcoming, with registration, offer and facilities placed in separate panels."
+  ],
+  "outcome": [
+   "A two-sided tri-fold concept that moves from announcement to reasons to choose and how to contact."
+  ]
+ },
+ {
+  "id": "loop-urban-cycling-club",
+  "title": "LOOP: Urban Cycling Club",
+  "category": "graphic",
+  "subcategory": "Brand Identity",
+  "images": [
+   "/img/projects/loop-urban-cycling-club-1.webp",
+   "/img/projects/loop-urban-cycling-club-2.webp",
+   "/img/projects/loop-urban-cycling-club-3.webp",
+   "/img/projects/loop-urban-cycling-club-4.webp",
+   "/img/projects/loop-urban-cycling-club-5.webp",
+   "/img/projects/loop-urban-cycling-club-6.webp",
+   "/img/projects/loop-urban-cycling-club-7.webp"
+  ],
+  "description": [
+   "LOOP is an urban cycling club built around community, movement and the love of riding in the city. I designed its complete brand identity — logo, colour palette, graphic patterns, social media look and brand applications — to feel energetic, modern and confident."
+  ],
+  "challenge": [
+   "The club needed a recognisable identity that could work everywhere a cycling community shows up: on jerseys and bikes, at events, on social media and inside an app, while expressing movement, freedom and togetherness."
+  ],
+  "approach": [
+   "The logo combines a continuous, infinity-inspired symbol with the idea of cycling. The symbol sits inside the wordmark and works on its own as an icon, representing endless movement, balance and the connection between riders and the city.",
+   "A vibrant orange stands for energy, enthusiasm and adventure, supported by black, light grey and white. Bold, modern typography keeps the brand confident, and a flowing wave shape, geometric forms and a repeating loop pattern give the identity a consistent visual language.",
+   "I then applied the system across touchpoints: an Instagram profile with highlight icons and a post grid, posters and campaign creatives (\"Keep The City Moving\", \"A Community for Urban Cyclists\"), event branding with a stage backdrop, bike, water bottle and feather flag, rider jerseys, and an app icon."
+  ],
+  "outcome": [
+   "A complete brand identity for LOOP Urban Cycling Club, including logo and icon, colour palette, patterns, social media design and event, apparel and app applications, presented as a brand identity case study."
+  ],
+  "role": "Brand Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "pebble-by-roshni-studio",
+  "title": "Pebble: by roshni studio",
+  "category": "graphic",
+  "subcategory": "Brand Identity",
+  "images": [
+   "/img/projects/pebble-by-roshni-studio-1.webp",
+   "/img/projects/pebble-by-roshni-studio-2.webp",
+   "/img/projects/pebble-by-roshni-studio-3.webp",
+   "/img/projects/pebble-by-roshni-studio-4.webp",
+   "/img/projects/pebble-by-roshni-studio-5.webp",
+   "/img/projects/pebble-by-roshni-studio-6.webp",
+   "/img/projects/pebble-by-roshni-studio-7.webp"
+  ],
+  "description": [
+   "Pebble by roshni studio is a kids' interior brand that creates thoughtful, playful and functional spaces for children. I designed its complete brand identity — logo, colour palette, typography and supporting visual assets — to feel warm, creative and child-friendly."
+  ],
+  "challenge": [
+   "The brand needed to feel playful enough for children while still looking calm, trustworthy and well-designed for the parents who choose the interiors."
+  ],
+  "approach": [
+   "I built the logo around a simple story: stacked pebbles, a little house, a sun and a growing plant, all drawn with soft, hand-made lines. The wordmark uses rounded, multi-coloured letters that echo the pebbles and keep the brand friendly.",
+   "The colour palette (coral #FF6B61, yellow #FFC34D, blue #6EC1E4 and green #97B487) is inspired by childhood, nature and creativity. Nunito (ExtraBold / Bold) and Poppins (Regular / Medium) pair soft, rounded headings with clean, readable body text.",
+   "To make the brand flexible, I added logo variations (icon only, black & white and a reversed version on coral) and a set of supporting visual assets — a pebble shape, sun, leaf, stacked pebbles and waves — for use across digital and physical touchpoints."
+  ],
+  "outcome": [
+   "A complete brand identity for Pebble, including logo and logo variations, colour palette, typography and supporting visual assets, presented as a brand guidelines deck."
+  ],
+  "role": "Brand Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "artham-infrastructure",
+  "title": "Artham Infrastructure",
+  "category": "graphic",
+  "subcategory": "Brand Identity",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131011/15_xmiwvw.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131109/16_p4c2nh.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131051/17_wihqa5.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131302/18_h2hspk.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131205/19_gfravp.png"
+  ],
+  "description": [
+   "Artham Infrastructure needed a complete brand identity — logo, colours and visual system — to represent a growing infrastructure company."
+  ],
+  "challenge": [
+   "Stand out in a competitive, mostly unbranded industry where trust is everything."
+  ],
+  "approach": [
+   "I started by understanding their positioning, then researched how larger infrastructure and construction brands build trust visually through strong, geometric marks and confident colour palettes. The logo and system were designed to feel stable and credible."
+  ],
+  "outcome": [
+   "Designed a complete brand identity for Artham Infrastructure, including logo mark, colour palette and visual system built to feel solid, trustworthy and consistent across every touchpoint, from stationery to site signage."
+  ],
+  "role": "Brand Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "shri-amar-sai-resort",
+  "title": "Shri Amar Sai Resort",
+  "category": "graphic",
+  "subcategory": "Brand Identity",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131218/20_sayfit.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131173/21_zmjcju.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131233/22_egpp84.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131296/24_jvlr8q.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131332/23_m4rhns.png"
+  ],
+  "description": [
+   "Shri Amar Sai Resort needed a brand identity that reflects hospitality and comfort rather than a corporate feel."
+  ],
+  "challenge": [
+   "Build an emotional connection with guests before they even arrive, without a corporate look."
+  ],
+  "approach": [
+   "I researched how resort and hospitality brands use warmer colours, softer typography and welcoming visual cues. The logo and colour system were designed to feel inviting and premium at the same time, matching the resort's positioning."
+  ],
+  "outcome": [
+   "Designed a complete brand identity for Shri Amar Sai Resort, including logo mark, colour palette and visual system built to feel warm and inviting, carrying the resort's identity consistently across signage, print and digital touchpoints."
+  ],
+  "role": "Brand Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "bhavya-construction-management",
+  "title": "Bhavya Construction Management",
+  "category": "graphic",
+  "subcategory": "Brand Identity",
+  "images": [
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131809/th_uun4hp.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131177/11_qcfbil.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786130990/13_cmrino.png",
+   "https://res.cloudinary.com/dk1kmgcqn/image/upload/v1786131059/14_u4mewq.png"
+  ],
+  "description": [
+   "Bhavya Construction Management needed a brand identity that communicates reliability and scale in the project management niche."
+  ],
+  "challenge": [
+   "Most competitors in construction management looked either too corporate or too generic."
+  ],
+  "approach": [
+   "I researched competitor branding in the construction management space to find a visual gap, then designed a logo and colour system that feels modern without losing the industry's sense of seriousness. Every element was built to work at both large (signage) and small (business card) scale."
+  ],
+  "outcome": [
+   "Designed a complete brand identity for Bhavya Construction Management, including logo mark, colour palette and visual system built to feel professional and dependable across print, digital and site branding."
+  ],
+  "role": "Brand Designer",
+  "tools": [
+   "Illustrator",
+   "Photoshop"
+  ]
+ },
+ {
+  "id": "wedding-invitation-website",
+  "title": "Wedding Invitation Website",
+  "category": "web",
+  "subcategory": "Website Development — Personal project",
+  "images": [
+   "/img/projects/wedding-invitation-website.webp"
+  ],
+  "link": "https://wedding-invitation-xi-fawn.vercel.app/",
+  "altText": "Wedding invitation website with an opening book animation, invitation and wedding functions screens",
+  "description": [
+   "An interactive digital wedding invitation website. Guests tap a book to open it, then see the invitation, a save-the-date countdown, a swipeable carousel of wedding functions, the schedule, and the venue with directions."
+  ],
+  "challenge": [
+   "A paper wedding card is static, and guests then have to ask someone for the dates, functions and venue. I wanted one link that gives guests everything on their phone, with the feel of a traditional invitation."
+  ],
+  "approach": [
+   "I designed and built the invitation as a mobile-first website.",
+   "Guests tap a book to open it, then see the invitation, a save-the-date countdown, a swipeable carousel of wedding functions, the schedule, and the venue with directions.",
+   "A deep purple and gold palette with floral and temple motifs gives it a traditional Indian wedding look."
+  ],
+  "outcome": [
+   "A live invitation website that can be shared as a single link and opened on any phone. It is a personal project, so the couple's names and family details are sample content, and it has no usage numbers to share."
+  ],
+  "duration": "3 days"
+ },
+ {
+  "id": "the-social-bling",
+  "title": "The Social Bling",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-the-social-bling.webp"
+  ],
+  "link": "https://thesocialbling.com/",
+  "altText": "The Social Bling website homepage",
+  "role": "UI/UX Design + Website Development",
+  "description": [
+   "Designed the UI/UX for a digital marketing agency website. Created a structured multi-page experience focused on services, portfolio and brand communication."
+  ],
+  "challenge": [
+   "A marketing agency has to stand out in a crowded field and show quickly what makes it different."
+  ],
+  "approach": [
+   "A large, bold headline that states the agency’s point of view",
+   "A short supporting line on content, strategy and culture",
+   "Clear navigation to services, work and blog"
+  ],
+  "outcome": [
+   "A first screen with a strong personality that leads visitors on to the agency’s services and work."
+  ]
+ },
+ {
+  "id": "cloud-raptor",
+  "title": "Cloud Raptor",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-cloud-raptor.webp"
+  ],
+  "link": "https://cloud-raptor.com/",
+  "altText": "Cloud Raptor website homepage",
+  "role": "UI/UX Design + Website Development",
+  "description": [
+   "Designed the complete UI/UX for a global cloud and digital-transformation consultancy. Translated the Figma design into a functional website using AI-assisted vibe coding."
+  ],
+  "challenge": [
+   "A technology consultancy offers many services, which can be hard for a business visitor to take in."
+  ],
+  "approach": [
+   "Navigation grouped into services, industries and case studies",
+   "A hero that states the promise in one line",
+   "A plain introduction with a world map to show global reach"
+  ],
+  "outcome": [
+   "Visitors can understand what the company does and choose where to go next."
+  ]
+ },
+ {
+  "id": "shobha-motive",
+  "title": "Shobha Motive",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-shobha-motive.webp"
+  ],
+  "link": "https://shobhamotive.in/",
+  "altText": "Shobha Motive website homepage",
+  "role": "UI/UX Design + Website Development",
+  "description": [
+   "Designed the complete UI/UX for an AI automation and web studio. Developed the website from Figma to functional implementation using vibe coding, combining visual design and AI-assisted development to deliver the live website."
+  ],
+  "challenge": [
+   "AI services can sound vague, so founders may not see what they would actually get."
+  ],
+  "approach": [
+   "A headline that separates what AI does from what people do",
+   "Two paths: book a strategy call or browse digital products",
+   "Menus for services, products, pricing and resources"
+  ],
+  "outcome": [
+   "The offer is explained in plain words with a clear next step."
+  ]
+ },
+ {
+  "id": "pawverse-pet-shop-website",
+  "title": "PawVerse: Pet Shop Website",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-pawverse-pet-shop-website.webp"
+  ],
+  "link": "https://pawversepreiumpetstore.netlify.app/",
+  "altText": "PawVerse pet shop website homepage",
+  "challenge": [
+   "Pet owners often need products and vet help, and hunting across separate places takes time."
+  ],
+  "approach": [
+   "Navigation by pet type, deals, care, adoption and vet booking",
+   "Two clear actions: shop the collection or book a vet visit",
+   "Ratings and key numbers to build trust"
+  ],
+  "outcome": [
+   "Shopping and vet booking can both be started from the first screen."
+  ],
+  "description": [
+   "A website for a pet store that brings shopping, pet care and vet booking together."
+  ]
+ },
+ {
+  "id": "hoperise-ngo-website",
+  "title": "HopeRise: NGO Website",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-hoperise-ngo-website.webp"
+  ],
+  "link": "https://hoperise-foundation-ngo-website.netlify.app/",
+  "altText": "HopeRise NGO website homepage",
+  "challenge": [
+   "People want to trust a charity and see where help goes before they donate."
+  ],
+  "approach": [
+   "A clear message with a prominent Donate Now button",
+   "Volunteer trust badge and a fundraising progress card",
+   "Navigation to impact, programs, campaigns and stories"
+  ],
+  "outcome": [
+   "Donating is easy to start, with proof of the work close by."
+  ],
+  "description": [
+   "A website for a charity foundation, built around giving and volunteering."
+  ]
+ },
+ {
+  "id": "lumea-beauty-beauty-brand-website",
+  "title": "Lumea Beauty: Beauty Brand Website",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-lumea-beauty-beauty-brand-website.webp"
+  ],
+  "link": "https://lumeabeautybrandwebsite.netlify.app/",
+  "altText": "Lumea Beauty brand website homepage",
+  "challenge": [
+   "Skincare shoppers want to know what suits their skin and whether they can trust the products."
+  ],
+  "approach": [
+   "A full-width portrait with a short, confident headline",
+   "Two actions: shop the range or take the skin quiz",
+   "Key facts on reviews and ingredients under the buttons"
+  ],
+  "outcome": [
+   "Visitors can shop directly or get guidance first."
+  ],
+  "description": [
+   "A website for a skincare brand focused on natural glow and confidence."
+  ]
+ },
+ {
+  "id": "aditya-ortho-orthopedic-website",
+  "title": "Aditya Ortho: Orthopedic Website",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-aditya-ortho-orthopedic-website.webp"
+  ],
+  "link": "https://aditya-ortho-website.vercel.app/",
+  "altText": "Aditya Ortho orthopedic website homepage",
+  "challenge": [
+   "Someone in pain needs to find the right support quickly, often without knowing the product name."
+  ],
+  "approach": [
+   "Shop by body part, activity, daily support or brand",
+   "Buttons to explore products or visit the store",
+   "Product count, brands and store location up front"
+  ],
+  "outcome": [
+   "Visitors can start from their need and also find the physical store."
+  ],
+  "description": [
+   "A website for an orthopedic support store in Bokaro."
+  ]
+ },
+ {
+  "id": "fluxbase-fintech-website",
+  "title": "Fluxbase: Fintech Website",
+  "category": "web",
+  "subcategory": "Website Development",
+  "images": [
+   "/img/projects/web-fluxbase-fintech-website.webp"
+  ],
+  "link": "https://fluxbase-site.vercel.app/",
+  "altText": "Fluxbase fintech website homepage",
+  "challenge": [
+   "Payment products are complex, and businesses need to feel they are clear and secure."
+  ],
+  "approach": [
+   "A short headline with a plain explanation below",
+   "Balance, security and payment cards that preview the product",
+   "Get Started and Book a Demo side by side"
+  ],
+  "outcome": [
+   "The product and its security message are visible right away."
+  ],
+  "description": [
+   "A website for a fintech platform offering payments and financial tools."
+  ]
+ },
+ {
+  "id": "jain-realties-ai-film",
+  "title": "Jain Realties: Walk Into Your Home",
+  "category": "video",
+  "subcategory": "AI Video",
+  "images": [],
+  "video": "video/jain-realties-ai-film.mp4",
+  "poster": "img/reels/jain-realties-ai-film.webp",
+  "description": [
+   "An AI-generated walk from the street into a premium residential project, edited into a cinematic reel with brand end card and contact details."
+  ],
+  "role": "AI video generation and editing",
+  "duration": "13 seconds",
+  "altText": "Jain Realties: Walk Into Your Home: ai video reel by Bittu Rai for Jain Realties"
+ },
+ {
+  "id": "maha-rera-residential-ad",
+  "title": "Residential Project Launch Ad",
+  "category": "video",
+  "subcategory": "AI Video",
+  "images": [],
+  "video": "video/maha-rera-residential-ad.mp4",
+  "poster": "img/reels/maha-rera-residential-ad.webp",
+  "description": [
+   "A project showcase built from AI-generated building visuals, with a clear RERA registration line so the ad stays compliant and trustworthy."
+  ],
+  "role": "AI video generation and editing",
+  "duration": "10 seconds",
+  "altText": "Residential Project Launch Ad: ai video reel by Bittu Rai for Real estate"
+ },
+ {
+  "id": "akkinos-dry-fruits-ad",
+  "title": "Akkinos: Dry Fruits Product Ad",
+  "category": "video",
+  "subcategory": "AI Video",
+  "images": [],
+  "video": "video/akkinos-dry-fruits-ad.mp4",
+  "poster": "img/reels/akkinos-dry-fruits-ad.webp",
+  "description": [
+   "AI-generated food footage that flows into designed product reveals for cashew, black pepper cashew and panchmewa packs, ending on a shop-now call to action."
+  ],
+  "role": "AI video generation and editing",
+  "duration": "23 seconds",
+  "altText": "Akkinos: Dry Fruits Product Ad: ai video reel by Bittu Rai for Akkinos"
+ },
+ {
+  "id": "keshar-kali-rice-ad",
+  "title": "Keshar Kali: Rice Brand Story",
+  "category": "video",
+  "subcategory": "AI Video",
+  "images": [],
+  "video": "video/keshar-kali-rice-ad.mp4",
+  "poster": "img/reels/keshar-kali-rice-ad.webp",
+  "description": [
+   "From the field to the plate: AI-generated farm and grain scenes, then the pack reveal and a call to order online."
+  ],
+  "role": "AI video generation and editing",
+  "duration": "32 seconds",
+  "altText": "Keshar Kali: Rice Brand Story: ai video reel by Bittu Rai for Keshar Kali"
+ },
+ {
+  "id": "merry-christmas-greeting-reel",
+  "title": "Merry Christmas Greeting Reel",
+  "category": "video",
+  "subcategory": "Motion Graphics",
+  "images": [],
+  "video": "video/merry-christmas-greeting-reel.mp4",
+  "poster": "img/reels/merry-christmas-greeting-reel.webp",
+  "description": [
+   "A vertical festive reel that greets viewers and shows a year of websites, UI/UX, social media and brand work."
+  ],
+  "challenge": [
+   "Send a season's greeting that also shows the range of my work, in a short vertical format."
+  ],
+  "approach": [
+   "String lights, snow and fireworks set the festive mood, while project cards, a countdown and large headlines keep the pace up."
+  ],
+  "outcome": [
+   "A 10-second reel that ends on a clear call to action to book a project."
+  ],
+  "role": "Motion graphics and animation",
+  "duration": "10 seconds",
+  "altText": "Merry Christmas Greeting Reel: motion graphics video by Bittu Rai"
+ },
+ {
+  "id": "want-a-designer-portfolio-intro",
+  "title": "Want a Designer? Portfolio Intro",
+  "category": "video",
+  "subcategory": "Motion Graphics",
+  "images": [],
+  "video": "video/want-a-designer-portfolio-intro.mp4",
+  "poster": "img/reels/want-a-designer-portfolio-intro.webp",
+  "description": [
+   "A landscape intro that opens with a question and then presents who I am and a stream of my projects."
+  ],
+  "challenge": [
+   "Introduce myself and show many projects quickly without making the screen feel busy."
+  ],
+  "approach": [
+   "A plain grey stage, a typed opening question and project cards that arrive in sets of three keep attention on the work."
+  ],
+  "outcome": [
+   "A 15-second portfolio intro that ends with a contact button."
+  ],
+  "role": "Motion graphics and animation",
+  "duration": "15 seconds",
+  "altText": "Want a Designer? Portfolio Intro: motion graphics video by Bittu Rai"
+ },
+ {
+  "id": "bitttudesigner-new-project-motion",
+  "title": "BitttuDesigner: New Project Motion",
+  "category": "video",
+  "subcategory": "Motion Graphics",
+  "images": [],
+  "video": "video/bitttudesigner-new-project-motion.mp4",
+  "poster": "img/reels/bitttudesigner-new-project-motion.webp",
+  "description": [
+   "A UI-style animation that turns starting a new project into a short product demo for my personal brand."
+  ],
+  "challenge": [
+   "Show the services I offer in a way that feels like using a product, not reading a list."
+  ],
+  "approach": [
+   "A cursor creates a new project, picks a service and runs it to success, with dark glass panels, an orange glow and a green finish."
+  ],
+  "outcome": [
+   "A 15-second brand animation that closes on a one-line promise."
+  ],
+  "role": "Motion graphics and animation",
+  "duration": "15 seconds",
+  "altText": "BitttuDesigner: New Project Motion: motion graphics video by Bittu Rai"
+ },
+ {
+  "id": "hello-im-bittu-rai-intro",
+  "title": "Hello, I’m Bittu Rai: Kinetic Intro",
+  "category": "video",
+  "subcategory": "Motion Graphics",
+  "images": [],
+  "video": "video/hello-im-bittu-rai-intro.mp4",
+  "poster": "img/reels/hello-im-bittu-rai-intro.webp",
+  "description": [
+   "A vertical kinetic typography intro that presents my name, roles and portfolio link."
+  ],
+  "challenge": [
+   "Fit a personal introduction and several roles into a few seconds and keep every word readable."
+  ],
+  "approach": [
+   "One idea per screen: a silhouette, an eye transition and role titles that swap one at a time, in off-white, black and green."
+  ],
+  "outcome": [
+   "A 14-second personal intro that ends with my experience line and portfolio address."
+  ],
+  "role": "Motion graphics and animation",
+  "duration": "14 seconds",
+  "altText": "Hello, I’m Bittu Rai: Kinetic Intro: motion graphics video by Bittu Rai"
+ }
+]
